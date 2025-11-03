@@ -1,0 +1,151 @@
+.destaque__album{
+    box-shadow: 0px 6px 6px rgba(0, 0, 0, 0.25);
+}
+
+.destaque__titulo {
+    padding: 2rem 4rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.destaque__album {
+    display: flex;
+    background-color: var(--fundo-destaque);
+    margin: 0 15%;
+    border-radius: 15px;
+    padding: 1.5rem 1rem;
+}
+
+.img-destaque {
+    border-radius: 15px;
+}
+
+.autor-destaque {
+    font-size: 1.5rem;
+}
+
+.nome-album-destaque {
+    font-size: 2rem;
+}
+
+.desc-destaque {
+    font-size: 1.2rem;
+}
+
+.info-destaque {
+    padding-left: 1rem;
+}
+
+.nome-album-destaque, .autor-destaque {
+    padding-bottom: 1.5rem ;
+}
+
+.opcoes-destaque {
+    display: flex;
+    margin-top: 3rem;
+}
+
+.opcoes-destaque__botoes {
+    padding: 1rem 2rem;
+    border-radius: 35px;
+    margin: 0 0.5rem;
+}
+
+.b1 {
+    background-color: var(--cor-assinatura);
+}
+
+.b2 {
+    background-color: var(--preto);
+    border-color: var(--fundo-album);
+    border: 0.5px solid;
+}
+
+.b1:hover {
+    background-color: var(--cor-assinatura-hover);
+    transform: scale(1.1);
+    transition: 0.25s;
+}
+
+.b2:hover {
+    background-color: var(--fundo-album);
+    transform: scale(1.1);
+    transition: 0.25s;
+
+}
+
+.opcoes-destaque__bandeja {
+    padding: 0.8rem 2rem;
+}
+
+#menu {
+    display: none;
+}
+
+.mostrar-mais__lista {
+    display:none;
+    position:absolute;
+    top:55%;
+    width: 25vh;
+    text-align: center;
+    border-radius: 7px;
+    background-color: var(--fundo-album);
+    z-index: 11;
+}
+
+.mostrar-mais:checked ~ .mostrar-mais__lista {
+    display: block;
+}
+
+.mostrar-mais__link {
+    text-decoration: none;
+    color: var(--branco);
+}
+
+.mostrar-mais__item:hover {
+    background: var(--botao-link);
+}
+.mostrar-mais__item {
+    padding: 0.8rem;
+}
+
+.mmi1 {
+    background: url("../assets/plusicon.svg") no-repeat;
+    background-position: 3%;
+}
+
+.mmi2 {
+    background: url("../assets/queue.svg") no-repeat;
+    background-position: 3%;
+    background-size: 2rem;
+}
+
+.mmi3 {
+    background: url("../assets/radui.svg") no-repeat;
+    background-size: 2rem;
+    background-position: 3%;
+}
+
+.mmi4 {
+    background: url("../assets/playlist.svg") no-repeat;
+    background-size: 1.6rem;
+    background-position: 6%;
+} 
+
+.mmi5 {
+    background: url("../assets/download.svg") no-repeat;
+    background-size: 2rem;
+    background-position: 3%;
+}
+
+.mmi6 {
+    background: url("../assets/share.svg") no-repeat;
+    background-size: 2rem;
+    background-position: 3%;
+}
+
+.mostrar-mais__rotulo {
+    position: absolute;
+    z-index: 12;
+    background: var(--fundo-destaque);
+}

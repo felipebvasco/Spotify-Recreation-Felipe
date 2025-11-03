@@ -1,0 +1,36 @@
+.titulo__apresentacao {
+    font-size: 2rem;
+    padding: 2rem 0rem 1rem 4rem;
+}
+
+.image-album {
+    border-radius: 10px;
+}
+
+.albuns__conjunto {
+    display: flex;
+    margin: 0 4rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.albuns__fundo {
+    padding: 0.75rem 0.25rem 2rem 0.25rem;
+    background-color: var(--fundo-album);
+    margin: 1rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.60);
+}
+
+.autor, .nome-album {
+    text-decoration: none;
+    margin: 0.5rem;
+}
+
+.nome-album {
+    font-size: 1.4rem;
+}
+.albuns__fundo:hover {
+    transform: scale(1.1);
+    transition: .3s;
+}

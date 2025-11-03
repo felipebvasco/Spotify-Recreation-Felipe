@@ -1,0 +1,47 @@
+.em-alta {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 2rem 4rem;
+}
+.blocoes {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 4rem;
+}
+
+.blocoes__unit {
+    background: var(--preto);
+    border-radius: 14px;
+    box-sizing: border-box;
+    width: 25%;
+    box-shadow: 0 6px 6px rgba(0,0,0.255);
+}
+
+.blocoes__unit:hover {
+    transform: scale(1.1);
+    transition: 0.7s;
+    background-color: var(--fundo-destaque);
+}
+
+.titulo__bloco {
+    display: flex;
+    align-items: center;
+}
+
+.unit__img {
+    margin: 1rem;
+    border-radius: 10px;
+}
+
+.info__artistas {
+    margin: 1rem;
+}
+
+.info__nome {
+    font-size: 1.5rem;
+}
+
+.info-criador {
+    font-size: 1.1rem;
+    margin-top: 0.6rem;
+}

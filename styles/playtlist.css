@@ -1,0 +1,29 @@
+.playlist-fundo {
+    display: flex;
+    padding: 0.5rem 6rem 0.5rem 1rem;
+    background-color: var(--fundo-album);
+    margin: 0rem 1rem 2rem 2rem;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.55);
+    align-items: center;
+    border-radius: 5px;
+}
+
+.playlists {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:flex-start;
+    margin: 1rem 12% 0 12%;
+
+}
+
+.playlist-fundo:hover{
+    transform: scale(1.1);
+    transition: .3s;
+}
+
+.playlist__nome {
+    font-size: 1rem;
+    margin-left: 1rem;
+    font-weight: 600;
+
+}

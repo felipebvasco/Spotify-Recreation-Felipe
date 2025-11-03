@@ -1,0 +1,37 @@
+@import url("./albuns.css");
+@import url("./destaque.css");
+@import url("./header.css");
+@import url("./playtlist.css");
+@import url("./footer.css");
+@import url("./Blocoes.css");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --branco: #FFFFFF;
+    --fundo: #2b2b2b;
+    --fundo-album: #6b6b6b;
+    --fundo-destaque: #3e403f;
+    --fonte-padrao: "Poppins", sans-serif;
+    --preto: #000000;
+    --cor-assinatura: #388a64;
+    --cor-assinatura-hover: #71cca2;
+    --botao-link: #414141;
+    --gradient: linear-gradient(360deg,rgba(0, 0, 0, 1) 0%, rgba(128, 128, 128, 1) 100%);
+}
+
+body {
+    background-color: var(--preto);
+    color: var(--branco);
+    font-size: 1rem;
+    font-family: var(--fonte-padrao);
+    box-sizing: border-box;
+    
+}
+
+.fundo-falso {
+    background-color: var(--fundo);
+    margin: 2rem 2rem 0 2rem;
+    border-radius: 20px;
+
+}
+

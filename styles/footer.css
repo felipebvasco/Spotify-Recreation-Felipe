@@ -1,0 +1,14 @@
+.rodape {
+    text-align: center;
+}
+
+.texto-rodape {
+    padding: 2rem 0 2rem 0;
+    background-color: var(--fundo-album);
+    font-size: 1.3rem;
+}
+
+.bold {
+    font-weight: 800;
+    color: var(--cor-assinatura-hover);
+}
